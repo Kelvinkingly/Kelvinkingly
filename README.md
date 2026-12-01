@@ -28,9 +28,12 @@ This portfolio brings together my **code, technical experiments, research and pr
 
 ## KnowEdge Digital Portfolio
 
-[Explore the hosted portfolio](https://knowedge-digital-portfolio.kelvinking4lif405039.chatgpt.site) · [Full source release](enterprise-portfolio/KnowEdge_Portfolio_Release_2026-12-01.zip)
+[Explore the hosted portfolio](https://portfolio-knowedge.infinityfree.io/) · [Latest source and CMS modules](enterprise-portfolio/website)
 
 AfriScholar and Civic Atlas: independent Drupal 11 projects with distinct designs, English/French/Portuguese/Arabic content and RTL interfaces. Both native CMS projects were installed and checked locally on Drupal 11.4.14. The hosted portfolio views are static; permanent Drupal hosting is pending. Also includes GlobalBridge, Meridian Academy, five brand manuals and selected client work.
+
+
+<table><tr><td width="25%"><a href="https://portfolio-knowedge.infinityfree.io/preview/afri/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/afri.webp" alt="AfriScholar homepage" width="100%"/></a><br/><b>AfriScholar</b></td><td width="25%"><a href="https://portfolio-knowedge.infinityfree.io/preview/civic/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/civic.webp" alt="Civic Atlas homepage" width="100%"/></a><br/><b>Civic Atlas</b></td><td width="25%"><a href="https://portfolio-knowedge.infinityfree.io/preview/global/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/global.webp" alt="GlobalBridge homepage" width="100%"/></a><br/><b>GlobalBridge</b></td><td width="25%"><a href="https://portfolio-knowedge.infinityfree.io/preview/meridian/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/meridian.webp" alt="Meridian Academy homepage" width="100%"/></a><br/><b>Meridian Academy</b></td></tr></table>
 
 ## Featured Web Development Projects
 

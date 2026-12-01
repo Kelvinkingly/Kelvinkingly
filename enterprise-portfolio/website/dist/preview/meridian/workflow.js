@@ -1,0 +1,1 @@
+document.querySelector('#flow').addEventListener('submit',e=>{e.preventDefault();const a=document.querySelector('#first').value,b=document.querySelector('#second').value;document.querySelector('#result').textContent='Selected: '+a+' / '+b+'. No application has been submitted.';document.querySelector('#steps').hidden=false;});

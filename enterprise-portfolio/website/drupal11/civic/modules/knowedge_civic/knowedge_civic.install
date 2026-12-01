@@ -1,0 +1,5 @@
+<?php
+/** Creates the initial translated portfolio content during module installation. */
+function knowedge_civic_install(): void {
+  require __DIR__ . '/seed-content.php';
+}

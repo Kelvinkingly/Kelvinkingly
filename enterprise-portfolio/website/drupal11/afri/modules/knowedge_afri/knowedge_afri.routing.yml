@@ -1,0 +1,7 @@
+knowedge_afri.portal:
+  path: /research-portal
+  defaults:
+    _controller: '\Drupal\knowedge_afri\Controller\Portal::view'
+    _title: AfriScholar
+  requirements:
+    _permission: access content

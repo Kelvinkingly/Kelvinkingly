@@ -1,0 +1,7 @@
+knowedge_civic.portal:
+  path: /service-portal
+  defaults:
+    _controller: '\Drupal\knowedge_civic\Controller\Portal::view'
+    _title: Civic Atlas
+  requirements:
+    _permission: access content

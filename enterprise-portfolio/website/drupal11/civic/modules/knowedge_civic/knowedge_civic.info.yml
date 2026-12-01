@@ -1,0 +1,11 @@
+name: Civic Atlas
+type: module
+description: Multilingual institutional portfolio platform
+core_version_requirement: ^11
+package: KnowEdge
+dependencies:
+  - drupal:node
+  - drupal:content_translation
+  - drupal:language
+  - drupal:locale
+  - drupal:config_translation
