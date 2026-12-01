@@ -64,7 +64,7 @@ final class Portal extends ControllerBase {
     $script = '<script>window.CODESRIA_CONTENT=' . json_encode($data, $flags)
       . ';window.CODESRIA_CONFIG=' . json_encode($config, $flags) . ';</script>';
     $html = str_replace('<script src="data.js" defer></script>', $script, $html);
-    foreach (['app.css', 'app.js', 'favicon.svg'] as $asset) {
+    foreach (['app.css', 'app.js?v=20261201-2', 'favicon.svg'] as $asset) {
       $html = str_replace('="' . $asset . '"', '="' . $assetBase . $asset . '"', $html);
     }
     return new Response($html, 200, [
