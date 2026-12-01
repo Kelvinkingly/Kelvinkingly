@@ -26,6 +26,12 @@ I also lead **[KnowEdge Publishing](https://knowedgepublishing.com)**, my publis
 
 This portfolio brings together my **code, technical experiments, research and project documentation**, reflecting my commitment to useful technology, clear communication and practical business value.
 
+## KnowEdge Digital Portfolio
+
+[Explore the hosted portfolio](https://knowedge-digital-portfolio.kelvinking4lif405039.chatgpt.site) · [Full source release](enterprise-portfolio/KnowEdge_Portfolio_Release_2026-12-01.zip)
+
+AfriScholar and Civic Atlas: independent Drupal 11 projects with distinct designs, English/French/Portuguese/Arabic content and RTL interfaces. Both native CMS projects were installed and checked locally on Drupal 11.4.14. The hosted portfolio views are static; permanent Drupal hosting is pending. Also includes GlobalBridge, Meridian Academy, five brand manuals and selected client work.
+
 ## Featured Web Development Projects
 
 A selection of independently developed, live WordPress portfolio platforms by **KnowEdge Business Development Services Ltd**. Select any homepage thumbnail to explore its live website.

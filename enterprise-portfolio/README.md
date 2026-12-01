@@ -1,22 +1,9 @@
-# KnowEdge Enterprise Portfolio
+# KnowEdge Digital Portfolio
 
-We develop institutional websites, multilingual digital platforms and original visual identity systems. This collection documents independent KnowEdge development projects, not commissioned client engagements.
+[Open the public portfolio](https://knowedge-digital-portfolio.kelvinking4lif405039.chatgpt.site)
 
-| Project | Technology | Scope |
-|---|---|---|
-| AfriScholar Research Institute | Drupal 11 | Research publications and multilingual institutional portal (English, French, Portuguese, Arabic) |
-| GlobalBridge Foundation | WordPress | Multilingual nonprofit programme and resource portal |
-| Meridian International Academy | Next.js | Multilingual academic course discovery |
-| LuxeStay | Brand identity | Luxury hospitality identity concept |
-| Aurevia Capital | Brand identity | Financial technology identity concept |
+[Download full source](KnowEdge_Portfolio_Release_2026-12-01.zip)
 
-All three institutional concepts also have original brand identities. The initial source release includes framework-specific code and static previews; native server installation, production builds, deployment, and comprehensive acceptance testing remain pending. This page is a project index, not a published source release or live demo.
+The release contains the public designs, two Drupal 11 projects (AfriScholar and Civic Atlas), GlobalBridge WordPress source, Meridian Next.js source and five brand manuals. Drupal installations were verified locally on Drupal 11.4.14: pages returned 200, four-language translations exist, CMS edits render, unpublished titles are excluded, anonymous content administration returns 403.
 
-## Existing work
-- [Reach & Touch Charity](https://reachandtouchcharity.org/) — client website
-- [HopeStream Endow Foundation](https://www.hopestreamendow.com/) — client website
-- [Empower Skilled Trades](https://empowerskilledtrades.org/) — chatbot implementation
-- [KnowEdge Publishing](https://knowedgepublishing.com/) — our own platform
-
-## Delivery
-Our Founder and CEO personally leads our multidisciplinary in-house team. We aim to become a trusted long-term technology partner.
+Public portfolio views are static; permanent native Drupal hosting still requires compatible PHP/database infrastructure. GlobalBridge and Meridian native hosting remain pending. Independent development projects are separate from commissioned client references.
