@@ -1,0 +1,11 @@
+codesria_concept.portal:
+  path: '/concept/{language}/{section}'
+  defaults:
+    _controller: '\Drupal\codesria_concept\Controller\Portal::view'
+    _title: 'CODESRIA concept'
+    language: 'en'
+    section: 'home'
+  requirements:
+    _permission: 'access content'
+    language: 'en|fr|pt|ar'
+    section: 'home|about|programmes|opportunities|publications|publication|news|article|events|afriak|fellows|search|contact'

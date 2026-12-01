@@ -1,0 +1,6 @@
+<?php
+
+/** Implements hook_install(). No public installation or mutation endpoint exists. */
+function codesria_concept_install(): void {
+  require __DIR__ . '/seed-content.php';
+}

@@ -1,0 +1,16 @@
+name: CODESRIA Bespoke Concept
+type: module
+description: Independent CODESRIA institutional website concept, with editable programme, publication, call, event, news and fellow records.
+core_version_requirement: ^11
+package: KnowEdge
+dependencies:
+  - drupal:node
+  - drupal:field
+  - drupal:text
+  - drupal:datetime
+  - drupal:language
+  - drupal:content_translation
+  - drupal:locale
+  - drupal:config_translation
+  - drupal:link
+  - drupal:options
