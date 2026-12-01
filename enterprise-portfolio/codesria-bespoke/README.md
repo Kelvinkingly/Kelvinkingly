@@ -2,8 +2,6 @@
 
 Fresh, independent Drupal 11 concept by KnowEdge. Not a commissioned CODESRIA website or endorsement. Original design, not a reskin of AfriScholar.
 
-[Live design review — Desktop / Mobile / WebView](https://portfolio-knowedge.infinityfree.io/codesria/review.html).
-
 Open `dist/review.html` through a web server for desktop, mobile and WebView previews. Thirteen templates cover home, about, programmes, AFRIAK, calls/list/detail, publications/list/detail, fellows, news, article, events, search and contact. The opportunity detail shares its list template with a record identifier.
 
 Design: forest green, gold accents, white editorial spaces, authentic CODESRIA activity photographs and publication covers, original geometric programme graphics, Manrope/DM Sans and Noto Sans Arabic. Existing CODESRIA logo preserved. All media rights remain with their respective owners; final production use requires the Council's approval and rights confirmation.
@@ -29,7 +27,7 @@ The native application was installed and tested locally with Drupal 11.4.14. CMS
 - Contact form prepares a local email; it does not collect, store or send data.
 - Browser sharing/clipboard for publication links when available.
 
-EN/FR/PT/AR interface templates are demonstrated; editorial records retain their original language until translations are supplied. This is not a completed translation project. WebView mode is an in-app responsive layout with safe-area spacing and touch navigation, not a compiled native app.
+EN/FR/PT/AR interface templates are demonstrated; editorial records retain their original language until translations are supplied. This is not a completed translation project. WebView opens the full-width responsive website. Desktop uses the wide-screen preview and Mobile uses a phone frame. This is a website, not a compiled native app.
 
 ## Production scope still required
 
