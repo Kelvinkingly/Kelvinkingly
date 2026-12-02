@@ -38,7 +38,10 @@ AfriScholar and Civic Atlas: independent Drupal 11 projects with distinct design
 
 ## Native Webflow Projects
 
-Two independent KnowEdge landing-page projects built in the Webflow Designer and hosted on Webflow.
+Two independent KnowEdge landing-page projects built in the Webflow Designer and hosted on Webflow. Both have been redesigned with licensed photography, stronger typography, responsive layouts and expanded footers.
+
+- **Nexora Technologies:** navy and mint technology design with infrastructure photography, platform and capability sections, FAQ cards, a contact section and a three-column footer.
+- **Aureon Energy:** forest green, cream and gold design with renewable-energy photography, capability cards, an editorial approach section, a project enquiry area and an expanded footer.
 
 | Project | Sector | Live website |
 | --- | --- | --- |
