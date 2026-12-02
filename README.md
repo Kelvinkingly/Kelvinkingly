@@ -36,6 +36,17 @@ AfriScholar and Civic Atlas: independent Drupal 11 projects with distinct design
 <table><tr><td width="50%" align="center" valign="top"><a href="https://portfolio-knowedge.infinityfree.io/preview/afri/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/afri.webp" alt="AfriScholar homepage" width="100%"/></a><br/><b>AfriScholar</b></td><td width="50%" align="center" valign="top"><a href="https://portfolio-knowedge.infinityfree.io/preview/civic/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/civic.webp" alt="Civic Atlas homepage" width="100%"/></a><br/><b>Civic Atlas</b></td></tr>
 <tr><td width="50%" align="center" valign="top"><a href="https://portfolio-knowedge.infinityfree.io/preview/global/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/global.webp" alt="GlobalBridge homepage" width="100%"/></a><br/><b>GlobalBridge</b></td><td width="50%" align="center" valign="top"><a href="https://portfolio-knowedge.infinityfree.io/preview/meridian/index.html"><img src="enterprise-portfolio/website/dist/media/thumbs/meridian.webp" alt="Meridian Academy homepage" width="100%"/></a><br/><b>Meridian Academy</b></td></tr></table>
 
+## Native Webflow Projects
+
+Two independent KnowEdge landing-page projects built in the Webflow Designer and hosted on Webflow.
+
+| Project | Sector | Live website |
+| --- | --- | --- |
+| **Nexora Technologies** | Enterprise technology, cloud and applied AI | [Explore Nexora](https://nexora-technologies-e75778.webflow.io/) |
+| **Aureon Energy** | Energy and infrastructure | [Explore Aureon](https://aureon-energy.webflow.io/) |
+
+[Review Aureon's native Webflow project](https://preview.webflow.com/preview/aureon-energy?utm_medium=preview_link&utm_source=designer&utm_content=aureon-energy&preview=af4b08791f0219db7c374fb2e2c1a078&workflow=sitePreview) — read-only Designer access.
+
 ## Featured Web Development Projects
 
 A selection of independently developed, live WordPress portfolio platforms by **KnowEdge Business Development Services Ltd**. Select any homepage thumbnail to explore its live website.
